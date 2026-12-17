@@ -54,7 +54,10 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <img class="hero-image" src="assets/hero-lammensyli.jpg" srcset="assets/hero-lammensyli-1440.jpg 1440w, assets/hero-lammensyli.jpg 2880w" sizes="100vw" alt="Revontulet Lammensylin yllä talviyössä" data-i18n-alt="heroAlt">
+      <picture class="hero-picture">
+        <source media="(max-width: 620px)" srcset="images/hero.jpg">
+        <img class="hero-image" src="assets/hero-lammensyli.jpg" srcset="assets/hero-lammensyli-1440.jpg 1440w, assets/hero-lammensyli.jpg 2880w" sizes="100vw" alt="Revontulet Lammensylin yllä talviyössä" data-i18n-alt="heroAlt">
+      </picture>
       <div class="hero-shade"></div>
       <div class="container hero-content">
         <p class="eyebrow" data-i18n="heroEyebrow">RUKA</p>
