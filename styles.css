@@ -354,7 +354,7 @@ button { color: inherit; }
     width: 100%;
     height: clamp(390px, 125vw, 520px);
     object-fit: cover;
-    object-position: 50% 55%;
+    object-position: 78% 55%;
   }
   .hero-shade {
     top: 72px;
